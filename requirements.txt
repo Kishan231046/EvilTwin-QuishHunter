@@ -1,0 +1,9 @@
+streamlit>=1.32.0
+opencv-python-headless>=4.9.0.80
+requests>=2.31.0
+python-whois>=0.9.4
+tldextract>=5.1.1
+idna>=3.6
+qrcode>=7.4.2
+Pillow>=10.2.0
+pandas>=2.2.0
